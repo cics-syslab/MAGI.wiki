@@ -1,5 +1,3 @@
-# Docker
-
 This page provides an overview of our project's Docker integration, including instructions on building Docker images, details on the automated build process via GitHub Actions, and information on environment variables and volumes.
 
 ## Building Docker Images
