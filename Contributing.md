@@ -4,8 +4,8 @@ We're excited to have you join our community of developers and contributors. Whe
 
 Before you begin contributing, please take a moment to familiarize yourself with our project:
 
-- **Read the documentation**: Understand how MAGI works and its core principles. Our [Wiki](#https://github.com/cics-syslab/MAGI/wiki) and [README](#) files are great places to start.
-- **Set up your environment**: Ensure you have the necessary development environment set up. Refer to our [Development Setup Guide](#) for instructions.
+- **Read the documentation**: Understand how MAGI works and its core principles. Our [Wiki](https://github.com/cics-syslab/MAGI/wiki) and [README](https://github.com/cics-syslab/MAGI/blob/main/README.md) files are great places to start.
+- **Set up your environment**: Ensure you have the necessary development environment set up. Refer to our [Setup Guide](https://github.com/cics-syslab/MAGI/wiki/Build) for instructions.
 - **Explore open issues**: Check out the current [issues](https://github.com/cics-syslab/MAGI/issues) to see if there's something you'd like to work on. Feel free to ask questions or discuss your ideas before starting work.
 
 ## How to Contribute
