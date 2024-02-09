@@ -9,7 +9,9 @@ Before you begin, ensure you have the following prerequisites installed on your 
 
 
 ## Setup
-    **Do not place the application in the Windows directory and run it in WSL (Windows Subsystem for Linux). See [here](FAQ) for why** 
+
+**Using WSL (Windows Subsystem for Linux) for running MAGI? Do not place the application in the Windows directory and see [here](https://github.com/cics-syslab/MAGI/wiki/FAQ#can-i-use-wsl-windows-subsystem-for-linux-to-rundevelop-magi) for why.**
+
 
 1. **Cloning the Repository**
 
