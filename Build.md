@@ -29,7 +29,7 @@ Before you begin, ensure you have the following prerequisites installed on your 
     cd MAGI
     ```
 
-2. **Install Dependencies**
+1. **Install Dependencies**
 
    Install all necessary dependencies by running:
 
@@ -39,7 +39,13 @@ Before you begin, ensure you have the following prerequisites installed on your 
 
    This command reads the `requirements.txt` file and installs all the Python packages listed there. Ensure you are connected to the internet and have permission to install these packages on your system.
 
-3. **Start the Program**
+1. (Optional) Run the setup script to initialize MAGI and check dependencies:
+
+    ```bash
+    python main.py --setup
+    ```
+
+1. **Start the Program**
 
    
     With the dependencies installed, you are now ready to start the program. Depending on your operating system, follow the instructions below:
