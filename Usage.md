@@ -14,6 +14,7 @@ A warm welcome and introductory notes about how to use MAGI effectively.
 
 ### Base Settings
 
+![](https://raw.githubusercontent.com/cics-syslab/MAGI/main/docs/images/webui_base_settings.png)
 This is where you'll provide basic information about your project. You can enable or disable various modules and plugins, which serve as add-ons to enhance the functionality of MAGI. Through the fields, users can fine-tune the settings to their preference. Some fields offer additional help or information when you hover your mouse over them, providing a smoother configuration experience.
 
 ### Add-ons (Module/Plugins)
