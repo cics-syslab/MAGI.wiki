@@ -38,7 +38,7 @@ Offers insights into the MAGI project, including version information and credits
 
 ## Modules and Plugins
 
-For a comprehensive list of available modules and plugins, refer to the [home wiki page](https://github.com/cics-syslab/MAGI/wiki#Available-Addons). This section helps users explore the additional functionalities that can be integrated into their projects through MAGI.
+For a comprehensive list of available modules and plugins, refer to the [Add-ons](https://github.com/cics-syslab/MAGI/wiki/Addons) page.
 
 ## Using the Autograder on Gradescope
 
