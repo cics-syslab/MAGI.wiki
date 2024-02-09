@@ -6,17 +6,18 @@ Before you begin, ensure you have the following prerequisites installed on your 
 
 - **Python 3.8+**: The software supports Python 3.8 and newer versions. However, we have tested it primarily with Python 3.10. Make sure Python and pip are correctly installed on your system by running `python --version` and `pip --version` in your terminal. If you're on a Unix-based OS (like Linux or macOS), you might need to use `python3` and `pip3` instead.
 
-## Cloning the Repository
 
-To get started, you'll first need to clone the MAGI repository to your local machine. Open your terminal, navigate to the directory where you want to clone the repository, and run the following command:
 
-```bash
-git clone https://github.com/cics-syslab/MAGI.git
-```
+## Setup
+    **Do not place the application in the Windows directory and run it in WSL (Windows Subsystem for Linux). See [here](FAQ) for why** 
 
-## Installation
+1. **Cloning the Repository**
 
-Once you have the repository cloned to your local machine, follow these steps to set up the software:
+    To get started, you'll first need to clone the MAGI repository to your local machine. Open your terminal, navigate to the directory where you want to clone the repository, and run the following command:
+
+    ```bash
+    git clone https://github.com/cics-syslab/MAGI.git
+    ```
 
 1. **Navigate to the MAGI Directory**
 
