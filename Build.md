@@ -1,3 +1,4 @@
+# Build
 This guide will walk you through the steps needed to set up and run MAGI on your system. Whether you are looking to contribute or just want to run the software, this is the place to start.
 
 ## Prerequisites
