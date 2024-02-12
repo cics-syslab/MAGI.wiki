@@ -1,6 +1,6 @@
 Welcome to the MAGI Wiki! This resource is dedicated to providing you with all the information you need to get started
 with MAGI, navigate its features, and make the most out of this powerful tool.
-# THe link on this page is broken, please use the sidebar at this moment
+# The link on this page is broken, please use the sidebar at this moment
 ## Quick Links
 
 - [Getting Started](#getting-started)
