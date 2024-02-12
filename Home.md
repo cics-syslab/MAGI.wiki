@@ -1,6 +1,6 @@
 Welcome to the MAGI Wiki! This resource is dedicated to providing you with all the information you need to get started
 with MAGI, navigate its features, and make the most out of this powerful tool.
-
+# THe link on this page is broken, please use the sidebar at this moment
 ## Quick Links
 
 - [Getting Started](#getting-started)
@@ -73,8 +73,3 @@ Find out more about the MAGI project, including its history, the team behind it,
 
 - [About the Project](#about-the-project)
 
----
-
-This template is a starting point and should be customized to fit the specifics of the MAGI project and its
-documentation needs. Each link should lead to a respective page or section within the Wiki that provides detailed
-information on the topic.
