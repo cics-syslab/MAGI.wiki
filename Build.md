@@ -52,11 +52,13 @@ for why.**
 
 1. **Start the Program**
 
-    With the dependencies installed, you are now ready to start the program. Depending on your operating system, follow the instructions below:
+   With the dependencies installed, you are now ready to start the program. Depending on your operating system, follow
+   the instructions below:
 
-    ### On Windows:
+   ### On Windows:
 
-    1. **Open Command Prompt**: Open Command Prompt in the MAGI project directory. You can do this by typing `cmd` in the address bar of the File Explorer window where the MAGI project folder is open and pressing Enter.
+    1. **Open Command Prompt**: Open Command Prompt in the MAGI project directory. You can do this by typing `cmd` in
+       the address bar of the File Explorer window where the MAGI project folder is open and pressing Enter.
 
     2. **Run the Program**: In the Command Prompt, execute the following command:
 
@@ -64,11 +66,13 @@ for why.**
         run.cmd
         ```
 
-    ### On Unix-based OS (Linux, macOS, etc.):
+   ### On Unix-based OS (Linux, macOS, etc.):
 
-    1. **Open Terminal**: Open a Terminal window and navigate to the MAGI project directory if you are not already there.
+    1. **Open Terminal**: Open a Terminal window and navigate to the MAGI project directory if you are not already
+       there.
 
-    2. **Make Script Executable** (if necessary): Before running the script for the first time, you may need to make it executable. Run the following command:
+    2. **Make Script Executable** (if necessary): Before running the script for the first time, you may need to make it
+       executable. Run the following command:
 
         ```bash
         chmod +x run.sh

@@ -32,11 +32,14 @@ process within the MAGI environment.
 <!-- - **[Plugin Name Placeholder]**: This is a placeholder for plugin descriptions. As specific plugins become available, they will be listed here with a brief description of their functionality and intended use case. -->
 
 ## Specification
+
 An Addon in this project must adhere to the following structure:
 
 - The Addon must be contained within a directory. The directory name and the class name of the Addon must be identical.
-- The Addon directory must contain an `__init__.py` file. This file must import the Addon class so it can be recognized by the system.
+- The Addon directory must contain an `__init__.py` file. This file must import the Addon class so it can be recognized
+  by the system.
 - The Addon directory must contain an `info.yaml` file at its root. This file contains information about the Addon.
+
 ```
 MyAddon/ 
 │ 
@@ -44,23 +47,28 @@ MyAddon/
 ├── info.yaml 
 └── my_addon.py
 ```
+
 In __init__.py:
+
 ```python
 from .my_addon import MyAddon
 
 ```
+
 In my_addon.py:
+
 ```
 class MyAddon:
     # Addon code goes here
 ```
+
 In info.yaml:
+
 ```
 name: My Addon
 version: 1.0.0
 description: This is my addon.
 ```
-
 
 ## Developing an Add-on
 
