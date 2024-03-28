@@ -8,7 +8,7 @@ Modules are designed to focus on specific programming concepts or problem sets, 
 
 - [Client Server Socket](https://github.com/cics-syslab/MAGI/tree/main/modules/ClientServerSocket)
 <!-- - [Thread Project Engine](https://github.com/nightdawnex/gsgen/tree/main/modules/ThreadingProjectEngine) -->
-- [Pointer Project Engine]<https://github.com/cics-syslab/MAGI/tree/main/modules/PointersProjectEngine>
+- [Pointer Project Engine](https://github.com/cics-syslab/MAGI/tree/main/modules/PointersProjectEngine)
 
 ## Plugins
 
