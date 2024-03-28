@@ -27,8 +27,6 @@ for why.**
 
 1. **Navigate to the MAGI Directory**
 
-   If you are not already in the MAGI directory after cloning, navigate to it with:
-
     ```bash
     cd MAGI
     ```
@@ -41,14 +39,22 @@ for why.**
     pip install -r requirements.txt
     ```
 
-   This command reads the `requirements.txt` file and installs all the Python packages listed there. Ensure you are
-   connected to the internet and have permission to install these packages on your system.
+   This command reads the `requirements.txt` file and installs all the Python packages listed there. Ensure you are connected to the internet and have permission to install these packages on your system.
 
-1. (Optional) Run the setup script to initialize MAGI and check dependencies:
+1. **RUN Add-on Setup (Unix Only)**
+
+   Use the provided script to install the dependencies of the plugins if there is one. Note that since usually this step involves installing with `apt`, `sudo` is required.
+
+   ```bash
+   sudo ./setup.sh
+   ```
+
+
+<!-- 1. (Optional) Run the setup script to initialize MAGI and check dependencies:
 
     ```bash
     python main.py --setup
-    ```
+    ``` -->
 
 1. **Start the Program**
 

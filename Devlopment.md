@@ -68,4 +68,3 @@ directories and their purposes:
 
 - **main.py**: The entrypoint to MAGI.
 
-
