@@ -10,15 +10,9 @@ socket connections. It's important to note that only one module can be active in
 
 ### List of Available Modules
 
-- **[Client Server Socket](https://github.com/cics-syslab/MAGI/blob/main/modules/ClientServerSocket/README.MD)**: This
-  module focuses on teaching networking concepts through the development of a client-server application using socket
-  programming. Students are tasked with implementing a client in C that interacts with a server, establishing
-  connections, performing handshakes, and solving server-sent questions. The module provides a practical experience in
-  network programming and a deep understanding of client-server architecture.
-
-<!-- Intentionally commented out as per guidelines
-- [Thread Project Engine](https://github.com/nightdawnex/gsgen/tree/main/modules/ThreadingProjectEngine): A module aimed at teaching threading and concurrency in programming. Students will learn how to manage multiple threads within an application, ensuring efficient execution and synchronization.
--->
+- [Client Server Socket](https://github.com/cics-syslab/MAGI/tree/main/modules/ClientServerSocket)
+<!-- - [Thread Project Engine](https://github.com/nightdawnex/gsgen/tree/main/modules/ThreadingProjectEngine) -->
+- [Pointer Project Engine]<https://github.com/cics-syslab/MAGI/tree/main/modules/PointersProjectEngine>
 
 ## Plugins
 
@@ -29,5 +23,5 @@ process within the MAGI environment.
 
 ### List of Available Plugins
 
-<!-- - **[Plugin Name Placeholder]**: This is a placeholder for plugin descriptions. As specific plugins become available, they will be listed here with a brief description of their functionality and intended use case. -->
-
+- [c_cpp](https://github.com/cics-syslab/MAGI/tree/main/plugins/c_cpp)
+- [gtest](https://github.com/cics-syslab/MAGI/tree/main/plugins/gtest)
