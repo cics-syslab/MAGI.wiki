@@ -1,6 +1,4 @@
-We're excited to have you join our community of developers and contributors. Whether you're looking to fix bugs, add new
-features, or improve documentation, your contributions are valuable to us. This page outlines how you can contribute to
-the MAGI project, including our guidelines and processes for submitting contributions.
+We're excited to have you join our community of developers and contributors. Whether you're looking to fix bugs, add new features, or improve documentation, your contributions are valuable to us. This page outlines how you can contribute to the MAGI project, including our guidelines and processes for submitting contributions.
 
 ## Getting Started
 

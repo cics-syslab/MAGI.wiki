@@ -24,7 +24,7 @@ from .my_addon import MyAddon
 
 In `my_addon.py`:
 
-```yaml
+```python
 class MyAddon:
     # Addon code goes here
 ```

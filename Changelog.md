@@ -1,7 +1,6 @@
 ## Versioning Scheme
 
-This project adheres to [Semantic Versioning](https://semver.org/). The version number format is `MAJOR.MINOR.PATCH`,
-where:
+This project adheres to [Semantic Versioning](https://semver.org/). The version number format is `MAJOR.MINOR.PATCH`, where:
 
 - `MAJOR` version increments indicate changes that break backward compatibility, include changes to system requirements,
   removal of features, or significant alterations to the user interface or workflow.
@@ -12,7 +11,7 @@ where:
 
 Adopt the new infrastructure.
 
-**Full Changelog**: https://github.com/cics-syslab/MAGI/compare/v1.0.2...v2.0.0
+[**Full Changelog**](https://github.com/cics-syslab/MAGI/compare/v1.0.2...v2.0.0)
 
 ## 1.0.2
 
