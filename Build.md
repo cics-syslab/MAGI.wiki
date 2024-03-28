@@ -43,21 +43,9 @@ for why.**
    sudo ./setup.sh
    ```
 
-
-
 1. **Start the Program**
 
    With the dependencies installed, you are now ready to start the program. Depending on your operating system, follow the instructions below:
-
-   ### On Windows
-
-    1. **Open Command Prompt**: Open Command Prompt in the MAGI project directory. You can do this by typing `cmd` in the address bar of the File Explorer window where the MAGI project folder is open and pressing Enter.
-
-    2. **Run the Program**: In the Command Prompt, execute the following command:
-
-        ```cmd
-        run.cmd
-        ```
 
    ### On Unix-based OS (Linux, macOS, etc.)
 
@@ -74,6 +62,16 @@ for why.**
 
         ```bash
         ./run.sh
+        ```
+
+   ### On Windows
+
+    1. **Open Command Prompt**: Open Command Prompt in the MAGI project directory. You can do this by typing `cmd` in the address bar of the File Explorer window where the MAGI project folder is open and pressing Enter.
+
+    2. **Run the Program**: In the Command Prompt, execute the following command:
+
+        ```cmd
+        run.cmd
         ```
 
 ## Troubleshooting
